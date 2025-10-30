@@ -1,0 +1,77 @@
+#include <iostream>
+#include <string> 
+using namespace std;
+int main()
+{
+int  a = 10;
+cout << "a= " << a << endl;
+int b = -5;
+cout << "b = " << b << endl;
+int c = -5;
+cout << "c = " << c << endl;
+int d = -5;
+cout << "d = " << d << endl;
+int e = -5;
+cout << "e = " << e << endl;
+short chislo2 = 11;
+cout << "chislo2 = " << chislo2 << endl;
+short chislo3 = 22;
+cout << "chislo3 = " << chislo3 << endl;
+short chislo4 = 33;
+cout << "chislo4 = " << chislo4 << endl;
+short chislo5 = 66;
+cout << "chislo5 = " << chislo5 << endl;
+short chislo6 = 77;
+cout << "chislo6 = " << chislo6 << endl;
+float SA = 12;
+cout << " SA = " << SA << endl;
+float VV = 11;
+cout << " VV = " << VV << endl;
+float AA = 22;
+cout << " AA = " << AA << endl;
+float BB = 44;
+cout << " BB = " << BB << endl;
+float CC = 55;
+cout << " CC = " << CC << endl;
+double SAS = 35;
+cout << " SAS = " << SAS << endl;
+double XXX = 35;
+cout << " XXX = " << XXX << endl;
+double NNN = 35;
+cout << " NNN = " << NNN << endl;
+double GBV = 35;
+cout << " GBV = " << GBV << endl;
+double FF4 = 35;
+cout << " FF4 = " << FF4 << endl;
+char CACPO = 1;
+cout << " CACPO = " << CACPO << endl;
+char CAOz = 2;
+cout << " CAOz = " << CAOz << endl;
+char ADWED = 3;
+cout << " ADWED = " << ADWED << endl;
+char ASFFGG = 4;
+cout << " ASFFGG = " << ASFFGG << endl;
+char sASJ = 5;
+cout << " sASJ = " << sASJ << endl;
+bool MAMA = 109;
+cout << " MAMA = " << MAMA << endl;
+bool DAD = 103;
+cout << " DAD = " << DAD << endl;
+bool LALO = 104;
+cout << " LALO = " << LALO << endl;
+bool FAFA = 105;
+cout << " FAFA = " << FAFA << endl;
+bool XZXZXD = 110;
+cout << " XZXZXD = " << XZXZXD << endl;
+string DASHA = "SAW";
+cout << " DASHA = " << DASHA << endl;
+string ZWEF = "ASEF";
+cout << " ZWEF = " << ZWEF << endl;
+string MOSKVA = "FDWE";
+cout << " MOSKVA = " << MOSKVA << endl;
+string xxsa = "srsf";
+cout << " xxsa = " << xxsa << endl;
+string VolGORAD = "FDWE";
+cout << " VolGORAD = " << VolGORAD << endl;
+
+}
